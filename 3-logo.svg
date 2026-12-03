@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200">
+<rect width="600" height="200" rx="24" fill="#0F172A"/>
+<rect x="30" y="40" width="80" height="120" rx="18" fill="#FBBF24"/>
+<path d="M58 70 L88 100 L58 130 Z" fill="#0F172A"/>
+<text x="135" y="105" font-family="Cairo, Arial, sans-serif" font-size="54" font-weight="700" fill="#F8FAFC">Lamha Kit</text>
+<text x="135" y="150" font-family="Cairo, Arial, sans-serif" font-size="38" font-weight="600" fill="#FBBF24">لمحة كيت</text>
+</svg>
